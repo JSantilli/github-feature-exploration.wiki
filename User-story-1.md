@@ -1,1 +1,1 @@
-new details
+details
